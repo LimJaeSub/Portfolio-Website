@@ -140,6 +140,7 @@ export const projects = [
       { id: 'PW-23', title: 'Firestore 보안 규칙 — roles/{uid} 기반', type: 'Task', status: 'In Progress', sprint: 'Phase 6' },
       { id: 'PW-24', title: '폴백 배너 단언(afterEach) + data-source.spec.js 분리', type: 'Task', status: 'To Do', sprint: 'Phase 6' },
       { id: 'PW-25', title: 'Firestore 연결 실패가 "프로젝트 없음"으로 보임 — getDocs가 캐시로 대답 (배포 후 발견)', type: 'Bug', status: 'Done', sprint: 'Phase 6' },
+      { id: 'PW-26', title: '한글이 OS마다 다른 폰트로 보임 — Inter에 한글 글리프가 없어 Pretendard로 교체', type: 'Bug', status: 'Done', sprint: 'Phase 6' },
     ],
 
     devLog: [

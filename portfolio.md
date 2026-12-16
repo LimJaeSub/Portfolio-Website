@@ -111,6 +111,7 @@ QA 엔지니어로서의 경력과 프로젝트를 소개하되, 결과물만 �
 | PW-23 | Firestore 보안 규칙 — roles/{uid} 기반 | Task | In Progress | Phase 6 |
 | PW-24 | 폴백 배너 단언(afterEach) + data-source.spec.js 분리 | Task | To Do | Phase 6 |
 | PW-25 | Firestore 연결 실패가 "프로젝트 없음"으로 보임 — getDocs가 캐시로 대답 (배포 후 발견) | Bug | Done | Phase 6 |
+| PW-26 | 한글이 OS마다 다른 폰트로 보임 — Inter에 한글 글리프가 없어 Pretendard로 교체 | Bug | Done | Phase 6 |
 
 ---
 
