@@ -47,7 +47,7 @@
   --color-hold-200: #f7e6c9;
   --color-hold-800: #6b5324;
 
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-sans: "Pretendard Variable", Pretendard, system-ui, sans-serif;
 
   /* 간격 스케일 — space-1 = 2.8px … space-8 = 22.4px */
   --spacing: 2.8px;

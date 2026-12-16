@@ -4,11 +4,17 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!--
+      Pretendard 가변 폰트. Inter에는 한글 글리프가 없어 한글이 OS 폰트로 갈렸다.
+      동적 서브셋 — 통파일은 2MB라 페이지에 나오는 글자 조각만 받는다.
+      font-display는 CDN 기본값 swap. optional은 첫 방문자가 시스템 폰트를 보게 된다.
+      CSS와 폰트를 같은 CORS 연결로 받도록 둘 다 crossorigin을 준다.
+    -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
       rel="stylesheet"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
     <title>임재섭 · QA Automation Engineer</title>
     <!--
